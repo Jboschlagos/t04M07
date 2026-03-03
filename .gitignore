@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+# Variables de entorno
+.env
+# Logs de Node
+*.log
+npm-debug.log*
+# Sistema operativo
+.DS_Store        # Mac
+Thumbs.db        # Windows
+# Editores
+.vscode/
+.idea/

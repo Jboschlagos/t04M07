@@ -1,0 +1,438 @@
+/* ─── VARIABLES ─────────────────────────────────────────── */
+:root {
+  --navy: #001f5b;
+  --navy-dark: #001240;
+  --navy-mid: #002a7a;
+  --gold: #c8a027;
+  --gold-light: #e6c14a;
+  --gold-pale: #f5e9c0;
+  --white: #ffffff;
+  --gray-bg: #f4f6fa;
+  --gray-line: #dde3ef;
+  --text-main: #0d1b3e;
+  --text-muted: #5a6480;
+}
+
+/* ─── BASE ───────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--gray-bg);
+  font-family: "Source Sans 3", sans-serif;
+  color: var(--text-main);
+}
+
+/* ─── NAVBAR ─────────────────────────────────────────────── */
+.navbar-security {
+  background: linear-gradient(
+    135deg,
+    var(--navy-dark) 0%,
+    var(--navy-mid) 100%
+  );
+  border-bottom: 3px solid var(--gold);
+  padding: 0.6rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 31, 91, 0.35);
+}
+
+.navbar-security .brand {
+  font-family: "Playfair Display", serif;
+  font-size: 1.45rem;
+  color: var(--white);
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  text-decoration: none;
+}
+
+.navbar-security .brand .gold-dot {
+  width: 10px;
+  height: 10px;
+  background: var(--gold);
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.navbar-security .brand .brand-gold {
+  color: var(--gold);
+  margin-left: 3px;
+}
+
+.navbar-security .nav-links {
+  display: flex;
+  gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-security .nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.45rem 0.9rem;
+  border-radius: 4px;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+
+.navbar-security .nav-links a:hover {
+  color: var(--gold-light);
+  background: rgba(200, 160, 39, 0.12);
+}
+
+.navbar-badge {
+  background: var(--gold);
+  color: var(--navy-dark);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.18rem 0.6rem;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ─── HERO CARD ──────────────────────────────────────────── */
+.hero-card {
+  background: linear-gradient(
+    120deg,
+    var(--navy-dark) 0%,
+    var(--navy-mid) 60%,
+    #1a3a8f 100%
+  );
+  border-radius: 12px;
+  padding: 2rem 2.2rem;
+  color: var(--white);
+  position: relative;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 8px 32px rgba(0, 31, 91, 0.22);
+}
+
+.hero-card::before {
+  content: "";
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: rgba(200, 160, 39, 0.1);
+  pointer-events: none;
+}
+
+.hero-card::after {
+  content: "";
+  position: absolute;
+  bottom: -60px;
+  right: 80px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: rgba(200, 160, 39, 0.06);
+  pointer-events: none;
+}
+
+.hero-card h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 1.9rem;
+  color: var(--gold-light);
+  margin-bottom: 0.4rem;
+}
+
+.hero-card p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.hero-card code {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--gold-light);
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+  font-size: 0.88rem;
+}
+
+.gold-line {
+  width: 48px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+  margin: 0.7rem 0 0.9rem;
+}
+
+/* ─── CARDS ──────────────────────────────────────────────── */
+.card {
+  border: 1px solid var(--gray-line);
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0, 31, 91, 0.07);
+}
+
+.card-header {
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 10px 10px 0 0 !important;
+  padding: 0.75rem 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ch-crear {
+  background: #1a7a45;
+  color: #fff;
+}
+.ch-mod {
+  background: #8a6800;
+  color: #fff;
+}
+.ch-query {
+  background: var(--navy);
+  color: var(--gold-light);
+}
+.ch-result {
+  background: #2c3a5a;
+  color: #fff;
+}
+.ch-delete {
+  background: #8b1a1a;
+  color: #fff;
+}
+
+/* ─── FORM CONTROLS ──────────────────────────────────────── */
+.form-control {
+  border: 1.5px solid var(--gray-line);
+  border-radius: 6px;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.75rem;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.form-control:focus {
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(0, 31, 91, 0.12);
+  outline: none;
+}
+
+.form-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* ─── BUTTONS ─────────────────────────────────────────────── */
+.btn-security-green {
+  background: #1a7a45;
+  color: #fff;
+  border: none;
+}
+.btn-security-green:hover {
+  background: #145f36;
+  color: #fff;
+}
+
+.btn-security-gold {
+  background: var(--gold);
+  color: var(--navy-dark);
+  border: none;
+  font-weight: 700;
+}
+.btn-security-gold:hover {
+  background: var(--gold-light);
+  color: var(--navy-dark);
+}
+
+.btn-security-navy {
+  background: var(--navy);
+  color: #fff;
+  border: none;
+}
+.btn-security-navy:hover {
+  background: var(--navy-dark);
+  color: #fff;
+}
+
+.btn-security-red {
+  background: #8b1a1a;
+  color: #fff;
+  border: none;
+}
+.btn-security-red:hover {
+  background: #6e1414;
+  color: #fff;
+}
+
+.btn-outline-navy {
+  border: 1.5px solid var(--navy);
+  color: var(--navy);
+  background: transparent;
+}
+.btn-outline-navy:hover {
+  background: var(--navy);
+  color: #fff;
+}
+
+/* ─── MENSAJES ───────────────────────────────────────────── */
+.mensaje {
+  font-size: 0.88rem;
+  font-weight: 600;
+  min-height: 1.4em;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+}
+
+.mensaje.ok {
+  background: #e6f4ee;
+  color: #145f36;
+}
+.mensaje.error {
+  background: #fdeaea;
+  color: #8b1a1a;
+}
+
+/* compatibilidad con clase "exito" del app.js original */
+.exito {
+  background: #e6f4ee;
+  color: #145f36;
+}
+
+/* ─── TABLA RESULTADOS ───────────────────────────────────── */
+#tabla-container table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+#tabla-container th {
+  background: var(--navy);
+  color: var(--gold-light);
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.6rem 0.9rem;
+}
+
+#tabla-container td {
+  padding: 0.55rem 0.9rem;
+  border-bottom: 1px solid var(--gray-line);
+  color: var(--text-main);
+}
+
+#tabla-container tr:last-child td {
+  border-bottom: none;
+}
+#tabla-container tr:hover td {
+  background: var(--gold-pale);
+}
+
+/* ─── TECH BADGES ────────────────────────────────────────── */
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  justify-content: center;
+  margin-top: 0.5rem;
+}
+
+.tech-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 1rem;
+  border-radius: 25px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  border: 2px solid transparent;
+  transition:
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+
+.tech-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tech-badge i {
+  font-size: 1rem;
+}
+
+.tb-node {
+  background: #1a3d1a;
+  color: #6fcf6f;
+  border-color: #2d6a2d;
+}
+.tb-express {
+  background: #1a1a1a;
+  color: #e0e0e0;
+  border-color: #444;
+}
+.tb-postgres {
+  background: #1a2a4a;
+  color: #7baee8;
+  border-color: #2a4a7a;
+}
+.tb-pg {
+  background: #0d2233;
+  color: #5ba3c9;
+  border-color: #1a4a6a;
+}
+.tb-bootstrap {
+  background: #2a1a4a;
+  color: #c084fc;
+  border-color: #5a2a9a;
+}
+.tb-html {
+  background: #3d1a0a;
+  color: #f4945c;
+  border-color: #7a3a1a;
+}
+.tb-css {
+  background: #0a1a3d;
+  color: #6ab0e8;
+  border-color: #1a3a7a;
+}
+.tb-js {
+  background: #2a2000;
+  color: #f0c040;
+  border-color: #5a4800;
+}
+.tb-thunder {
+  background: #1a0a3d;
+  color: #c084fc;
+  border-color: #4a1a8a;
+}
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+footer {
+  border-top: 2px solid var(--gold);
+  background: var(--navy-dark);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 1.5rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.footer-name {
+  font-family: "Playfair Display", serif;
+  color: var(--gold-light);
+  font-size: 1.1rem;
+}
